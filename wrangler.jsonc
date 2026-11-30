@@ -1,5 +1,5 @@
 {
-  "name": "bsecgcp",
+  "name": "b-sector-gamecp-frontend",
   "main": ".open-next/worker.js",
   "compatibility_date": "2024-12-30",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
